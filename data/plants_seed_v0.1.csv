@@ -1,0 +1,86 @@
+﻿id,status,scientific_name,rank,zh,ja,en,category,markets,market_evidence,light_tiers,light_source,dli_min,dli_min_source,dli_ideal_low,dli_ideal_high,dli_ideal_source,direct_sun_ok,water_code,water_interval_days_base,humidity,temperature_class,temp_min_c (HC365),fertilize_days (HC365),growth_form (HC365),turn_pot_reminder
+aglaonema,ready,Aglaonema spp.,genus,粗肋草（万年青）,アグラオネマ,Chinese evergreen,foliage,CN US,,medium/low,uga_b1318,0.6,uf_rh917,1.7,4.3,tier_rule_v1,False,surface_dry,7,average,average,,,,
+aloe-vera,ready,Aloe vera,species,芦荟,アロエ・ベラ,Aloe vera,succulent,CN JP US EU,cn_pconline_2026,sunny,uga_b1318,8.6,tier_rule_v1,8.6,no cap,tier_rule_v1,True,mostly_dry,14,low,warm,4.0,30,compact,False
+aspidistra-elatior,ready,Aspidistra elatior,species,一叶兰（蜘蛛抱蛋）,ハラン,Cast-iron plant,foliage,JP US EU,,medium/low,uga_b1318,0.2,tier_rule_v1,1.7,4.3,tier_rule_v1,False,surface_dry,7,low,average,16.0,60,bushy,True
+asplenium-nidus,ready,Asplenium nidus,species,鸟巢蕨,アスプレニウム,Bird's nest fern,fern,CN JP US,,medium,uga_b1318,0.6,tier_rule_v1,1.7,4.3,tier_rule_v1,False,keep_moist,5,average,average,16.0,14,compact,False
+adiantum-raddianum,ready,Adiantum raddianum,species,铁线蕨,アジアンタム,Maidenhair fern,fern,JP US EU,,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,keep_moist,5,high,average,20.0,30,bushy,True
+beaucarnea-recurvata,ready,Beaucarnea recurvata,species,酒瓶兰,トックリラン,Ponytail palm,succulent,CN JP US,,sunny,uga_b1318,1.9,uf_rh917,8.6,no cap,tier_rule_v1,True,mostly_dry,14,low,average,10.0,365,upright,True
+schefflera-arboricola,ready,Heptapleurum arboricola,species,鹅掌藤（鸭脚木）,シェフレラ,Dwarf umbrella tree,foliage,CN JP US EU,cn_smzdm_2026,high/medium,uga_b1318,1.3,uf_rh917,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,,,,
+calathea,ready,Goeppertia spp. (Calathea),genus,竹芋,カラテア,Calathea,foliage,CN US EU,eu_livingetc_2025,high/medium,uga_b1318,1.3,uf_rh917,4.3,8.6,tier_rule_v1,False,keep_moist,5,average,average,,,,
+goeppertia-orbifolia,ready,Goeppertia orbifolia,species,青苹果竹芋,カラテア・オルビフォリア,Calathea orbifolia,foliage,CN US EU,,high,ncsu_toolbox,1.3,tier_rule_v1,4.3,8.6,tier_rule_v1,False,keep_moist,5,,,,,,
+chamaedorea-elegans,ready,Chamaedorea elegans,species,袖珍椰子,テーブルヤシ,Parlor palm,palm,CN JP US EU,jp_mybest_2026,medium/low,uga_b1318,0.6,uf_rh917,1.7,4.3,tier_rule_v1,False,surface_dry,7,average,average,,,,
+chlorophytum-comosum,ready,Chlorophytum comosum,species,吊兰,オリヅルラン,Spider plant,foliage,CN JP US EU,cn_pconline_2026,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,keep_moist,5,average,average,12.0,14,trailing,False
+dypsis-lutescens,ready,Dypsis lutescens,species,散尾葵,アレカヤシ,Areca palm,palm,CN JP US EU,jp_rankking_2025,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,keep_moist,5,average,average,,,,
+clivia-miniata,ready,Clivia miniata,species,君子兰,クンシラン,Clivia,flowering,CN JP,,high,uga_b1318,1.3,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,,,,
+codiaeum-variegatum,ready,Codiaeum variegatum,species,变叶木,クロトン,Croton,foliage,CN JP US,,sunny,uga_b1318,1.3,uf_rh917,8.6,no cap,tier_rule_v1,True,keep_moist,5,high,average,,,,
+coffea-arabica,ready,Coffea arabica,species,咖啡树,コーヒーの木,Coffee plant,foliage,JP US EU,,high,uga_b1318,1.3,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,,,,
+crassula-ovata,ready,Crassula ovata,species,玉树（燕子掌）,金のなる木（カゲツ）,Jade plant,succulent,CN JP US EU,,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,4.0,30,upright,True
+dieffenbachia,ready,Dieffenbachia spp.,genus,花叶万年青,ディフェンバキア,Dumb cane,foliage,CN US,,high/medium,uga_b1318,1.3,uf_rh917,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,,,,
+dracaena-fragrans,ready,Dracaena fragrans,species,香龙血树（巴西木）,幸福の木（ドラセナ・マッサンゲアナ）,Corn plant,foliage,CN JP US EU,cn_smzdm_2026,high/medium,uga_b1318,1.3,uf_rh917,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,,,,
+dracaena-marginata,ready,Dracaena marginata,species,千年木（红边龙血树）,ドラセナ・コンシンネ,Dragon tree,foliage,CN JP US EU,,high/medium/low,uga_b1318,1.3,uf_rh917,1.7,8.6,tier_rule_v1,False,surface_dry,7,average,average,,,,
+dracaena-trifasciata,ready,Dracaena trifasciata,species,虎尾兰（虎皮兰）,サンスベリア,Snake plant,succulent,CN JP US EU,cn_pconline_2026 cn_smzdm_2026 jp_mybest_2026 jp_rankking_2025,high/medium/low,uga_b1318,0.2,tier_rule_v1,1.7,8.6,tier_rule_v1,False,mostly_dry,14,low,average,14.0,365,upright,True
+epipremnum-aureum,ready,Epipremnum aureum,species,绿萝,ポトス,Golden pothos,foliage,CN JP US EU,cn_pconline_2026 jp_mybest_2026,high/medium/low,uga_b1318,0.6,uf_rh917,1.7,8.6,tier_rule_v1,False,surface_dry,7,average,average,16.0,14,climbing,False
+euphorbia-milii,ready,Euphorbia milii,species,虎刺梅（铁海棠）,ハナキリン,Crown of thorns,succulent,CN JP,,sunny,uga_b1318,8.6,tier_rule_v1,8.6,no cap,tier_rule_v1,True,mostly_dry,14,average,average,12.0,14,upright,True
+fatsia-japonica,ready,Fatsia japonica,species,八角金盘,ヤツデ,Japanese aralia,foliage,CN JP EU,,medium/low,uga_b1318,0.2,tier_rule_v1,1.7,4.3,tier_rule_v1,False,surface_dry,7,average,cool,,,,
+ficus-benjamina,ready,Ficus benjamina,species,垂叶榕,ベンジャミン,Weeping fig,foliage,CN JP US EU,jp_mybest_2026 jp_rankking_2025,sunny/high/medium,uga_b1318,1.3,uf_rh917,4.3,no cap,tier_rule_v1,True,surface_dry,7,average,average,,,,
+ficus-elastica,ready,Ficus elastica,species,橡皮树,フィカス・エラスティカ（インドゴムノキ）,Rubber plant,foliage,CN JP US EU,cn_smzdm_2026,sunny/high/medium,uga_b1318,0.6,tier_rule_v1,4.3,no cap,tier_rule_v1,True,surface_dry,7,average,average,16.0,14,upright,True
+ficus-lyrata,ready,Ficus lyrata,species,琴叶榕,フィカス・リラータ（カシワバゴムノキ）,Fiddle-leaf fig,foliage,CN JP US EU,cn_smzdm_2026,sunny/high/medium,uga_b1318,1.3,uf_rh917,4.3,no cap,tier_rule_v1,True,surface_dry,7,average,average,16.0,14,upright,True
+ficus-microcarpa,ready,Ficus microcarpa,species,榕树（人参榕）,ガジュマル,Chinese banyan,foliage,CN JP,jp_mybest_2026,sunny/high,ncsu_toolbox,1.3,tier_rule_v1,8.6,no cap,tier_rule_v1,True,surface_dry,7,,,,,,
+fittonia,ready,Fittonia albivenis,species,网纹草,フィットニア,Nerve plant,foliage,CN JP US,,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,keep_moist,5,high,average,16.0,14,compact,False
+haworthia,ready,Haworthiopsis fasciata,species,条纹十二卷,ハオルチア（十二の巻）,Zebra haworthia,succulent,CN JP US,,sunny/high,uga_b1318,1.3,tier_rule_v1,8.6,no cap,tier_rule_v1,True,mostly_dry,14,low,average,,,,
+hedera-helix,ready,Hedera helix,species,常春藤,ヘデラ（アイビー）,English ivy,foliage,CN JP US EU,cn_pconline_2026,high/medium,uga_b1318,1.3,uf_rh917,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,cool,4.0,14,climbing,False
+howea-forsteriana,ready,Howea forsteriana,species,荷威椰子,ケンチャヤシ,Kentia palm,palm,JP US EU,,high/medium/low,uga_b1318,1.3,uf_rh917,1.7,8.6,tier_rule_v1,False,surface_dry,7,average,average,,,,
+hoya-carnosa,ready,Hoya carnosa,species,球兰,ホヤ・カルノーサ,Wax plant,foliage,CN JP US EU,,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,10.0,14,trailing,False
+hoya-kerrii,ready,Hoya kerrii,species,心叶球兰,ホヤ・ケリー,Sweetheart hoya,succulent,CN JP US EU,,high,uga_b1318,1.3,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,16.0,14,climbing,False
+kalanchoe-blossfeldiana,ready,Kalanchoe blossfeldiana,species,长寿花,カランコエ,Flaming Katy,flowering,CN JP EU,,sunny/high,uga_b1318,1.3,tier_rule_v1,8.6,no cap,tier_rule_v1,True,surface_dry,7,average,average,,,,
+maranta-leuconeura,ready,Maranta leuconeura,species,豹纹竹芋,マランタ,Prayer plant,foliage,CN US EU,,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,14.0,14,trailing,False
+monstera-deliciosa,ready,Monstera deliciosa,species,龟背竹,モンステラ,Monstera,foliage,CN JP US EU,cn_pconline_2026 cn_smzdm_2026 eu_livingetc_2025,high/medium/low,uga_b1318,0.2,tier_rule_v1,1.7,8.6,tier_rule_v1,False,surface_dry,7,average,average,18.0,14,climbing,False
+nephrolepis-exaltata,ready,Nephrolepis exaltata,species,波士顿蕨,ネフロレピス,Boston fern,fern,CN JP US EU,,high/medium,uga_b1318,1.3,uf_rh917,4.3,8.6,tier_rule_v1,False,surface_dry,7,high,average,,,,
+peperomia-obtusifolia,ready,Peperomia obtusifolia,species,豆瓣绿,ペペロミア・オブツシフォリア,Baby rubber plant,foliage,CN JP US,,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,12.0,30,compact,False
+peperomia-caperata,ready,Peperomia caperata,species,皱叶椒草,ペペロミア・カペラータ,Emerald ripple peperomia,foliage,CN JP US,,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,12.0,14,compact,False
+philodendron-hederaceum,ready,Philodendron hederaceum,species,心叶蔓绿绒,フィロデンドロン・オキシカルジウム,Heartleaf philodendron,foliage,CN JP US EU,,high/medium/low,uga_b1318,0.6,uf_rh917,1.7,8.6,tier_rule_v1,False,surface_dry,7,average,average,14.0,14,trailing,False
+thaumatophyllum-bipinnatifidum,ready,Thaumatophyllum bipinnatifidum,species,春羽,セローム,Lacy tree philodendron,foliage,CN JP US,,high/medium/low,uga_b1318,0.2,tier_rule_v1,1.7,8.6,tier_rule_v1,False,surface_dry,7,average,average,,,,
+pilea-cadierei,ready,Pilea cadierei,species,冷水花,ピレア・カディエレイ,Aluminum plant,foliage,CN JP,,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,keep_moist,5,high,average,12.0,14,compact,False
+polyscias-fruticosa,ready,Polyscias fruticosa,species,南洋参,ポリシャス,Ming aralia,foliage,JP US,jp_rankking_2025,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,,,,
+radermachera-sinica,partial,Radermachera sinica,species,幸福树（菜豆树）,ステレオスペルマム,China doll,foliage,CN JP,,high,uf_rh917,1.9,uf_rh917,4.3,8.6,tier_rule_v1,False,,,,,,,,
+rhapis-excelsa,ready,Rhapis excelsa,species,棕竹,カンノンチク,Lady palm,palm,CN JP,,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,,,,
+saintpaulia,ready,Streptocarpus sect. Saintpaulia,genus,非洲紫罗兰,セントポーリア,African violet,flowering,CN JP US EU,,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,keep_moist,5,average,average,16.0,30,compact,False
+schlumbergera-truncata,ready,Schlumbergera truncata,species,蟹爪兰,シャコバサボテン,Christmas cactus,succulent,CN JP US EU,,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,12.0,14,compact,False
+scindapsus-pictus,ready,Scindapsus pictus,species,银星绿萝,スキンダプサス,Satin pothos,foliage,CN JP US,,medium,uga_b1318,0.6,tier_rule_v1,1.7,4.3,tier_rule_v1,False,surface_dry,7,average,average,10.0,14,climbing,False
+spathiphyllum,ready,Spathiphyllum spp.,genus,白掌（一帆风顺）,スパティフィラム,Peace lily,foliage,CN JP US EU,cn_pconline_2026,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,keep_moist,5,average,average,18.0,14,upright,True
+syngonium-podophyllum,ready,Syngonium podophyllum,species,合果芋,シンゴニウム,Arrowhead plant,foliage,CN JP US,,high/medium/low,uga_b1318,0.6,uf_rh917,1.7,8.6,tier_rule_v1,False,surface_dry,7,average,average,16.0,14,climbing,False
+tillandsia,ready,Tillandsia spp.,genus,空气凤梨,エアプランツ（チランジア）,Air plant,bromeliad,CN JP US EU,jp_mybest_2026,high,uga_b1318,1.3,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,16.0,30,compact,False
+yucca-gigantea,ready,Yucca gigantea,species,象脚丝兰（荷兰铁）,ユッカ,Spineless yucca,foliage,CN JP EU,jp_mybest_2026,high,uga_b1318,1.3,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,low,average,,,,
+agave,ready,Agave spp.,genus,龙舌兰,アガベ,Agave,succulent,CN JP US,,sunny,uga_b1318,8.6,tier_rule_v1,8.6,no cap,tier_rule_v1,True,surface_dry,7,average,average,,,,
+echeveria,ready,Echeveria spp.,genus,拟石莲花,エケベリア,Echeveria,succulent,CN JP US,,sunny/high,uga_b1318,1.3,tier_rule_v1,8.6,no cap,tier_rule_v1,True,mostly_dry,14,low,average,,,,
+platycerium-bifurcatum,ready,Platycerium bifurcatum,species,鹿角蕨,ビカクシダ,Staghorn fern,fern,CN JP US,,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,12.0,90,bushy,True
+ardisia-crenata,ready,Ardisia crenata,species,朱砂根（富贵籽）,マンリョウ,Coral berry,flowering,CN JP,,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,keep_moist,5,average,average,12.0,30,upright,True
+citrus-microcarpa,ready,Citrus × microcarpa,species,四季橘,シキキツ（カラマンシー）,Calamondin,flowering,CN JP US,,sunny/high,uga_b1318,1.3,tier_rule_v1,8.6,no cap,tier_rule_v1,True,surface_dry,7,average,cool,,,,
+hibiscus-rosa-sinensis,ready,Hibiscus rosa-sinensis,species,朱槿（扶桑）,ハイビスカス,Chinese hibiscus,flowering,CN JP,,sunny,uga_b1318,8.6,tier_rule_v1,8.6,no cap,tier_rule_v1,True,surface_dry,7,average,average,,,,
+pelargonium-hortorum,ready,Pelargonium × hortorum,species,天竺葵,ゼラニウム,Geranium,flowering,CN JP EU,,sunny/high,uga_b1318,1.3,tier_rule_v1,8.6,no cap,tier_rule_v1,True,surface_dry,7,average,cool,,,,
+euphorbia-pulcherrima,ready,Euphorbia pulcherrima,species,一品红,ポインセチア,Poinsettia,flowering,CN JP US EU,,sunny/high,uga_b1318,1.3,tier_rule_v1,8.6,no cap,tier_rule_v1,True,surface_dry,7,average,average,,,,
+araucaria-heterophylla,ready,Araucaria heterophylla,species,南洋杉,シマナンヨウスギ（アラウカリア）,Norfolk Island pine,foliage,CN JP US EU,,high/medium,uga_b1318,1.3,uf_rh917,4.3,8.6,tier_rule_v1,False,keep_moist,5,average,average,,,,
+ceropegia-woodii,ready,Ceropegia woodii,species,爱之蔓,ハートカズラ,String of hearts,succulent,CN JP US EU,,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,10.0,30,trailing,False
+begonia-rex,ready,Begonia Rex Cultorum Group,group,蟆叶秋海棠,レックスベゴニア,Rex begonia,foliage,CN JP US EU,,high/medium,uga_b1318,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,average,average,,,,
+phalaenopsis,ready,Phalaenopsis spp.,genus,蝴蝶兰,コチョウラン,Moth orchid,orchid,CN JP US EU,,medium/low,ncsu_toolbox,0.2,tier_rule_v1,1.7,4.3,tier_rule_v1,False,surface_dry,7,,,18.0,14,upright,True
+zamioculcas-zamiifolia,ready,Zamioculcas zamiifolia,species,金钱树（雪铁芋）,ザミオクルカス,ZZ plant,foliage,CN JP US EU,,high/low,ncsu_toolbox,0.2,tier_rule_v1,4.3,8.6,tier_rule_v1,False,mostly_dry,14,,,16.0,90,upright,True
+dracaena-sanderiana,ready,Dracaena sanderiana,species,富贵竹,ミリオンバンブー,Lucky bamboo,foliage,CN JP US,,medium/low,ncsu_toolbox,0.2,tier_rule_v1,1.7,4.3,tier_rule_v1,False,keep_moist,5,,,,,,
+pachira-aquatica,ready,Pachira aquatica,species,发财树,パキラ,Money tree,foliage,CN JP US,cn_smzdm_2026 jp_mybest_2026,high,ncsu_toolbox,1.3,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,,,12.0,14,upright,True
+pilea-peperomioides,ready,Pilea peperomioides,species,镜面草,ピレア・ペペロミオイデス,Chinese money plant,foliage,CN JP US EU,,high/medium,ncsu_toolbox,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,,,12.0,14,upright,True
+olea-europaea,partial,Olea europaea,species,油橄榄,オリーブ,Olive tree,tree,JP US EU,,sunny,ncsu_toolbox,8.6,tier_rule_v1,8.6,no cap,tier_rule_v1,True,,,,,,,,
+strelitzia-reginae,ready,Strelitzia reginae,species,鹤望兰（天堂鸟）,ストレリチア・レギネ,Bird of paradise,foliage,CN JP US EU,cn_smzdm_2026 jp_mybest_2026,sunny/high,ncsu_toolbox,1.3,tier_rule_v1,8.6,no cap,tier_rule_v1,True,surface_dry,7,,,,,,
+strelitzia-nicolai,ready,Strelitzia nicolai,species,大鹤望兰,ストレリチア・オーガスタ,Giant bird of paradise,foliage,CN JP US EU,jp_mybest_2026 jp_rankking_2025,high,ncsu_toolbox,1.3,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,,,,,,
+asparagus-setaceus,ready,Asparagus setaceus,species,文竹,アスパラガス・プルモーサス,Asparagus fern,foliage,CN JP,,high/medium,ncsu_toolbox,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,,,,,,
+alocasia,ready,Alocasia spp.,genus,海芋（滴水观音）,クワズイモ（アロカシア）,Alocasia / elephant ear,foliage,CN JP US EU,,high/medium,ncsu_toolbox,0.6,tier_rule_v1,4.3,8.6,tier_rule_v1,False,keep_moist,5,,,,,,
+gardenia-jasminoides,ready,Gardenia jasminoides,species,栀子花,クチナシ,Gardenia,flowering,CN JP US,,sunny/high/medium,ncsu_toolbox,0.6,tier_rule_v1,4.3,no cap,tier_rule_v1,True,keep_moist,5,,,,,,
+jasminum-sambac,ready,Jasminum sambac,species,茉莉花,マツリカ（ジャスミン）,Arabian jasmine,flowering,CN JP,,sunny,ncsu_toolbox,8.6,tier_rule_v1,8.6,no cap,tier_rule_v1,True,keep_moist,5,,,,,,
+kroenleinia-grusonii,ready,Kroenleinia grusonii,species,金琥,キンシャチ（金鯱）,Golden barrel cactus,succulent,CN JP US,,sunny/high,ncsu_toolbox,1.3,tier_rule_v1,8.6,no cap,tier_rule_v1,True,mostly_dry,14,,,,,,
+curio-rowleyanus,ready,Curio rowleyanus,species,珍珠吊兰（佛珠）,グリーンネックレス,String of pearls,succulent,CN JP US EU,,high,ncsu_toolbox,1.3,tier_rule_v1,4.3,8.6,tier_rule_v1,False,surface_dry,7,,,10.0,90,trailing,False
+ocimum-basilicum,partial,Ocimum basilicum,species,罗勒,バジル,Basil,herb,CN JP US EU,,sunny/high,ncsu_toolbox,1.3,tier_rule_v1,12.0,no cap,msu_dli_2019,True,,,,,,,,
+mentha,partial,Mentha spp.,genus,薄荷,ミント,Mint,herb,CN JP US EU,,sunny,msu_dli_2019,8.6,tier_rule_v1,12.0,no cap,msu_dli_2019,True,,,,,,,,
+salvia-rosmarinus,partial,Salvia rosmarinus,species,迷迭香,ローズマリー,Rosemary,herb,CN JP US EU,,sunny,msu_dli_2019,8.6,tier_rule_v1,12.0,no cap,msu_dli_2019,True,,,,,,,,
+ficus-umbellata,needs_source,Ficus umbellata,species,伞叶榕,フィカス・ウンベラータ,Umbrella fig,foliage,JP,,,,,,,,,,,,,,,,,
+ficus-benghalensis,needs_source,Ficus benghalensis,species,孟加拉榕,フィカス・ベンガレンシス,Banyan fig,foliage,JP,,,,,,,,,,,,,,,,,
+cojoba-arborea,needs_source,Cojoba arborea,species,美洲合欢（含羞树）,エバーフレッシュ,Ever fresh tree,foliage,JP,,,,,,,,,,,,,,,,,
+cinnamomum-kotoense,needs_source,Cinnamomum kotoense,species,平安树（兰屿肉桂）,ランダイニッケイ,Lanyu cinnamon,foliage,CN,,,,,,,,,,,,,,,,,
+hydrocotyle-verticillata,needs_source,Hydrocotyle verticillata,species,铜钱草,ウォーターコイン,Whorled pennywort,foliage,CN JP,,,,,,,,,,,,,,,,,

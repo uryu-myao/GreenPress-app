@@ -1,0 +1,3936 @@
+{
+  "schema_version": "0.1",
+  "generated": "2026-11-16",
+  "light_model": {
+    "version": "tier_rule_v1",
+    "constants": {
+      "ftc_per_umol_sunlight": 5.0,
+      "lux_per_umol_sunlight": 54,
+      "photoperiod_h": 12,
+      "mol_per_day_per_ftc": 0.00864,
+      "sources": [
+        "msu_sensor_2012",
+        "uf_rh917"
+      ]
+    },
+    "tiers": {
+      "low": {
+        "uga_min_ftc": 25,
+        "uga_preferred_ftc": [
+          75,
+          200
+        ],
+        "dli_survive": 0.2,
+        "dli_preferred": [
+          0.6,
+          1.7
+        ]
+      },
+      "medium": {
+        "uga_min_ftc": 75,
+        "uga_preferred_ftc": [
+          200,
+          500
+        ],
+        "dli_survive": 0.6,
+        "dli_preferred": [
+          1.7,
+          4.3
+        ]
+      },
+      "high": {
+        "uga_min_ftc": 150,
+        "uga_preferred_ftc": [
+          500,
+          1000
+        ],
+        "dli_survive": 1.3,
+        "dli_preferred": [
+          4.3,
+          8.6
+        ]
+      },
+      "sunny": {
+        "uga_min_ftc": 1000,
+        "uga_preferred_ftc": [
+          1000,
+          null
+        ],
+        "dli_survive": 8.6,
+        "dli_preferred": [
+          8.6,
+          null
+        ]
+      }
+    },
+    "rules": [
+      "dli_min = UF RH-91-7 species minimum (ft-c x 12 h) when listed, else the survive value of the dimmest listed tier",
+      "dli_ideal = union of preferred bands of the listed tiers, leaving out the dimmest tier when 2+ tiers are listed",
+      "herbs: dli_ideal_low = 12 (MSU, leafy greens and herbs 12+)",
+      "NCSU light categories map to tiers: full sun=sunny, partial shade=high, dappled=medium, deep shade=low"
+    ]
+  },
+  "sources": {
+    "uga_b1318": {
+      "title": "Growing Indoor Plants with Success (Bulletin 1318), Table 3",
+      "author": "Bodie V. Pennisi",
+      "publisher": "University of Georgia Cooperative Extension",
+      "year": "reviewed 2022",
+      "url": "https://fieldreport.caes.uga.edu/wp-content/uploads/2025/08/B-1318_6.pdf",
+      "grade": "A",
+      "used_for": "per-species light, temperature, humidity and watering codes; light-tier foot-candle ranges"
+    },
+    "uf_rh917": {
+      "title": "Light and Fertilizer Recommendations for the Interior Maintenance of Acclimatized Foliage Plants (RH-91-7)",
+      "author": "C.A. Conover, R.T. Poole, R.W. Henley",
+      "publisher": "University of Florida IFAS, CFREC-Apopka",
+      "year": "c. 1991",
+      "url": "https://mrec.ifas.ufl.edu/Foliage/Resrpts/rh_91_7.htm",
+      "grade": "A",
+      "used_for": "per-species minimum interior light (ft-c); 12-18 h/day lighting note"
+    },
+    "ncsu_toolbox": {
+      "title": "Extension Gardener Plant Toolbox",
+      "author": "NC State Extension",
+      "publisher": "North Carolina State University",
+      "year": "accessed 2026-11-16",
+      "url": "https://plants.ces.ncsu.edu/",
+      "grade": "A",
+      "used_for": "per-species light exposure category for species missing from UGA table"
+    },
+    "msu_dli_2019": {
+      "title": "DLI \"Requirements\" (Technically Speaking)",
+      "author": "Erik Runkle",
+      "publisher": "Michigan State University / GPN",
+      "year": "2019",
+      "url": "https://www.canr.msu.edu/floriculture/uploads/files/dli requirements.pdf",
+      "grade": "A",
+      "used_for": "target DLI by crop type: foliage plants 6-10, leafy greens and herbs 12+"
+    },
+    "msu_sensor_2012": {
+      "title": "Which Light Sensor Should I Use?",
+      "author": "Erik Runkle",
+      "publisher": "Michigan State University / GPN",
+      "year": "2012",
+      "url": "https://www.canr.msu.edu/uploads/resources/pdfs/light-units-and-sensors.pdf",
+      "grade": "A",
+      "used_for": "sunlight conversion: 1 umol/m2/s = 5.0 ft-c = 54 lux"
+    },
+    "hc365": {
+      "title": "125 Houseplant Care Sheet (Houseplant Care 365, Airtable export)",
+      "author": "Houseplant Care 365",
+      "publisher": "user-provided spreadsheet",
+      "year": "n/a",
+      "url": "",
+      "grade": "B",
+      "used_for": "minimum temperature, fertilizing frequency, growth form (secondary source; licence to be confirmed)"
+    },
+    "jp_mybest_2026": {
+      "title": "寝室向けの観葉植物のおすすめ人気ランキング",
+      "publisher": "マイベスト",
+      "year": "2026-11-10",
+      "url": "https://my-best.com/17125",
+      "grade": "market",
+      "used_for": "JP market evidence"
+    },
+    "jp_rankking_2025": {
+      "title": "大型観葉植物の人気おすすめランキング19選",
+      "publisher": "ランク王",
+      "year": "2025-06-23",
+      "url": "https://rank-king.jp/article/29942",
+      "grade": "market",
+      "used_for": "JP market evidence"
+    },
+    "cn_pconline_2026": {
+      "title": "适合新手的植物室内盆栽有哪些",
+      "publisher": "太平洋电脑网",
+      "year": "2026-08-02",
+      "url": "https://best.pconline.com.cn/guide/77740.html",
+      "grade": "market",
+      "used_for": "CN market evidence"
+    },
+    "cn_smzdm_2026": {
+      "title": "别只看颜值！选对大型室内绿植",
+      "publisher": "什么值得买",
+      "year": "2026-02-06",
+      "url": "https://post.smzdm.com/p/aogznvor",
+      "grade": "market",
+      "used_for": "CN market evidence"
+    },
+    "eu_livingetc_2025": {
+      "title": "What Were the Most Popular Houseplants in 2025?",
+      "author": "Amiya Baratan, quoting Plants & Flowers Foundation Holland",
+      "publisher": "Livingetc",
+      "year": "2025-12-30",
+      "url": "https://www.livingetc.com/advice/most-loved-houseplants-of-2025",
+      "grade": "market",
+      "used_for": "EU market evidence"
+    }
+  },
+  "plants": [
+    {
+      "id": "aglaonema",
+      "scientific_name": "Aglaonema spp.",
+      "rank": "genus",
+      "names": {
+        "zh": "粗肋草（万年青）",
+        "ja": "アグラオネマ",
+        "en": "Chinese evergreen"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "medium",
+          "low"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 1.7,
+        "dli_ideal_high": 4.3,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "aloe-vera",
+      "scientific_name": "Aloe vera",
+      "rank": "species",
+      "names": {
+        "zh": "芦荟",
+        "ja": "アロエ・ベラ",
+        "en": "Aloe vera"
+      },
+      "names_review": "pending_native_review",
+      "category": "succulent",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "cn_pconline_2026"
+      ],
+      "light": {
+        "tiers": [
+          "sunny"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 8.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 8.6,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "mostly_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 14,
+        "water_interval_method": "assumption_v1",
+        "humidity": "low",
+        "temperature_class": "warm",
+        "temp_min_c": 4.0,
+        "fertilize_days": 30,
+        "growth_form": "compact",
+        "hc365_match": "Aloe vera",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "aspidistra-elatior",
+      "scientific_name": "Aspidistra elatior",
+      "rank": "species",
+      "names": {
+        "zh": "一叶兰（蜘蛛抱蛋）",
+        "ja": "ハラン",
+        "en": "Cast-iron plant"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "medium",
+          "low"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.2,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 1.7,
+        "dli_ideal_high": 4.3,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "low",
+        "temperature_class": "average",
+        "temp_min_c": 16.0,
+        "fertilize_days": 60,
+        "growth_form": "bushy",
+        "hc365_match": "Aspidistra elatior 'Milky Way'",
+        "turn_pot_reminder": true
+      },
+      "status": "ready"
+    },
+    {
+      "id": "asplenium-nidus",
+      "scientific_name": "Asplenium nidus",
+      "rank": "species",
+      "names": {
+        "zh": "鸟巢蕨",
+        "ja": "アスプレニウム",
+        "en": "Bird's nest fern"
+      },
+      "names_review": "pending_native_review",
+      "category": "fern",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 1.7,
+        "dli_ideal_high": 4.3,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "keep_moist",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 5,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 16.0,
+        "fertilize_days": 14,
+        "growth_form": "compact",
+        "hc365_match": "Asplenium nidus",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "adiantum-raddianum",
+      "scientific_name": "Adiantum raddianum",
+      "rank": "species",
+      "names": {
+        "zh": "铁线蕨",
+        "ja": "アジアンタム",
+        "en": "Maidenhair fern"
+      },
+      "names_review": "pending_native_review",
+      "category": "fern",
+      "markets": [
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "keep_moist",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 5,
+        "water_interval_method": "assumption_v1",
+        "humidity": "high",
+        "temperature_class": "average",
+        "temp_min_c": 20.0,
+        "fertilize_days": 30,
+        "growth_form": "bushy",
+        "hc365_match": "Adiantum raddianum",
+        "turn_pot_reminder": true
+      },
+      "status": "ready"
+    },
+    {
+      "id": "beaucarnea-recurvata",
+      "scientific_name": "Beaucarnea recurvata",
+      "rank": "species",
+      "names": {
+        "zh": "酒瓶兰",
+        "ja": "トックリラン",
+        "en": "Ponytail palm"
+      },
+      "names_review": "pending_native_review",
+      "category": "succulent",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.9,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 8.6,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "mostly_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 14,
+        "water_interval_method": "assumption_v1",
+        "humidity": "low",
+        "temperature_class": "average",
+        "temp_min_c": 10.0,
+        "fertilize_days": 365,
+        "growth_form": "upright",
+        "hc365_match": "Beaucarnea recurvata",
+        "turn_pot_reminder": true
+      },
+      "status": "ready"
+    },
+    {
+      "id": "schefflera-arboricola",
+      "scientific_name": "Heptapleurum arboricola",
+      "rank": "species",
+      "names": {
+        "zh": "鹅掌藤（鸭脚木）",
+        "ja": "シェフレラ",
+        "en": "Dwarf umbrella tree"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "cn_smzdm_2026"
+      ],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "calathea",
+      "scientific_name": "Goeppertia spp. (Calathea)",
+      "rank": "genus",
+      "names": {
+        "zh": "竹芋",
+        "ja": "カラテア",
+        "en": "Calathea"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "eu_livingetc_2025"
+      ],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "keep_moist",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 5,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "goeppertia-orbifolia",
+      "scientific_name": "Goeppertia orbifolia",
+      "rank": "species",
+      "names": {
+        "zh": "青苹果竹芋",
+        "ja": "カラテア・オルビフォリア",
+        "en": "Calathea orbifolia"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high"
+        ],
+        "tier_source": "ncsu_toolbox",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "keep_moist",
+        "water_source": "ncsu_toolbox_text_interpreted",
+        "water_interval_days_base": 5,
+        "water_interval_method": "assumption_v1",
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "chamaedorea-elegans",
+      "scientific_name": "Chamaedorea elegans",
+      "rank": "species",
+      "names": {
+        "zh": "袖珍椰子",
+        "ja": "テーブルヤシ",
+        "en": "Parlor palm"
+      },
+      "names_review": "pending_native_review",
+      "category": "palm",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "jp_mybest_2026"
+      ],
+      "light": {
+        "tiers": [
+          "medium",
+          "low"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 1.7,
+        "dli_ideal_high": 4.3,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "chlorophytum-comosum",
+      "scientific_name": "Chlorophytum comosum",
+      "rank": "species",
+      "names": {
+        "zh": "吊兰",
+        "ja": "オリヅルラン",
+        "en": "Spider plant"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "cn_pconline_2026"
+      ],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "keep_moist",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 5,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 12.0,
+        "fertilize_days": 14,
+        "growth_form": "trailing",
+        "hc365_match": "Chlorophytum comosum",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "dypsis-lutescens",
+      "scientific_name": "Dypsis lutescens",
+      "rank": "species",
+      "names": {
+        "zh": "散尾葵",
+        "ja": "アレカヤシ",
+        "en": "Areca palm"
+      },
+      "names_review": "pending_native_review",
+      "category": "palm",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "jp_rankking_2025"
+      ],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "keep_moist",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 5,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "clivia-miniata",
+      "scientific_name": "Clivia miniata",
+      "rank": "species",
+      "names": {
+        "zh": "君子兰",
+        "ja": "クンシラン",
+        "en": "Clivia"
+      },
+      "names_review": "pending_native_review",
+      "category": "flowering",
+      "markets": [
+        "CN",
+        "JP"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "codiaeum-variegatum",
+      "scientific_name": "Codiaeum variegatum",
+      "rank": "species",
+      "names": {
+        "zh": "变叶木",
+        "ja": "クロトン",
+        "en": "Croton"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 8.6,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "keep_moist",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 5,
+        "water_interval_method": "assumption_v1",
+        "humidity": "high",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "coffea-arabica",
+      "scientific_name": "Coffea arabica",
+      "rank": "species",
+      "names": {
+        "zh": "咖啡树",
+        "ja": "コーヒーの木",
+        "en": "Coffee plant"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "crassula-ovata",
+      "scientific_name": "Crassula ovata",
+      "rank": "species",
+      "names": {
+        "zh": "玉树（燕子掌）",
+        "ja": "金のなる木（カゲツ）",
+        "en": "Jade plant"
+      },
+      "names_review": "pending_native_review",
+      "category": "succulent",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 4.0,
+        "fertilize_days": 30,
+        "growth_form": "upright",
+        "hc365_match": "Crassula ovata 'Crosby's Compact'",
+        "turn_pot_reminder": true
+      },
+      "status": "ready"
+    },
+    {
+      "id": "dieffenbachia",
+      "scientific_name": "Dieffenbachia spp.",
+      "rank": "genus",
+      "names": {
+        "zh": "花叶万年青",
+        "ja": "ディフェンバキア",
+        "en": "Dumb cane"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "dracaena-fragrans",
+      "scientific_name": "Dracaena fragrans",
+      "rank": "species",
+      "names": {
+        "zh": "香龙血树（巴西木）",
+        "ja": "幸福の木（ドラセナ・マッサンゲアナ）",
+        "en": "Corn plant"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "cn_smzdm_2026"
+      ],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "dracaena-marginata",
+      "scientific_name": "Dracaena marginata",
+      "rank": "species",
+      "names": {
+        "zh": "千年木（红边龙血树）",
+        "ja": "ドラセナ・コンシンネ",
+        "en": "Dragon tree"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium",
+          "low"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 1.7,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "dracaena-trifasciata",
+      "scientific_name": "Dracaena trifasciata",
+      "rank": "species",
+      "names": {
+        "zh": "虎尾兰（虎皮兰）",
+        "ja": "サンスベリア",
+        "en": "Snake plant"
+      },
+      "names_review": "pending_native_review",
+      "category": "succulent",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "cn_pconline_2026",
+        "cn_smzdm_2026",
+        "jp_mybest_2026",
+        "jp_rankking_2025"
+      ],
+      "light": {
+        "tiers": [
+          "high",
+          "medium",
+          "low"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.2,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 1.7,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "mostly_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 14,
+        "water_interval_method": "assumption_v1",
+        "humidity": "low",
+        "temperature_class": "average",
+        "temp_min_c": 14.0,
+        "fertilize_days": 365,
+        "growth_form": "upright",
+        "hc365_match": "Dracaena trifasciata",
+        "turn_pot_reminder": true
+      },
+      "status": "ready"
+    },
+    {
+      "id": "epipremnum-aureum",
+      "scientific_name": "Epipremnum aureum",
+      "rank": "species",
+      "names": {
+        "zh": "绿萝",
+        "ja": "ポトス",
+        "en": "Golden pothos"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "cn_pconline_2026",
+        "jp_mybest_2026"
+      ],
+      "light": {
+        "tiers": [
+          "high",
+          "medium",
+          "low"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 1.7,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 16.0,
+        "fertilize_days": 14,
+        "growth_form": "climbing",
+        "hc365_match": "Epipremnum aureum",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "euphorbia-milii",
+      "scientific_name": "Euphorbia milii",
+      "rank": "species",
+      "names": {
+        "zh": "虎刺梅（铁海棠）",
+        "ja": "ハナキリン",
+        "en": "Crown of thorns"
+      },
+      "names_review": "pending_native_review",
+      "category": "succulent",
+      "markets": [
+        "CN",
+        "JP"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 8.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 8.6,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "mostly_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 14,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 12.0,
+        "fertilize_days": 14,
+        "growth_form": "upright",
+        "hc365_match": "Euphorbia milii",
+        "turn_pot_reminder": true
+      },
+      "status": "ready"
+    },
+    {
+      "id": "fatsia-japonica",
+      "scientific_name": "Fatsia japonica",
+      "rank": "species",
+      "names": {
+        "zh": "八角金盘",
+        "ja": "ヤツデ",
+        "en": "Japanese aralia"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "medium",
+          "low"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.2,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 1.7,
+        "dli_ideal_high": 4.3,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "cool",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "ficus-benjamina",
+      "scientific_name": "Ficus benjamina",
+      "rank": "species",
+      "names": {
+        "zh": "垂叶榕",
+        "ja": "ベンジャミン",
+        "en": "Weeping fig"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "jp_mybest_2026",
+        "jp_rankking_2025"
+      ],
+      "light": {
+        "tiers": [
+          "sunny",
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "ficus-elastica",
+      "scientific_name": "Ficus elastica",
+      "rank": "species",
+      "names": {
+        "zh": "橡皮树",
+        "ja": "フィカス・エラスティカ（インドゴムノキ）",
+        "en": "Rubber plant"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "cn_smzdm_2026"
+      ],
+      "light": {
+        "tiers": [
+          "sunny",
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 16.0,
+        "fertilize_days": 14,
+        "growth_form": "upright",
+        "hc365_match": "Ficus elastica 'Variegata'",
+        "turn_pot_reminder": true
+      },
+      "status": "ready"
+    },
+    {
+      "id": "ficus-lyrata",
+      "scientific_name": "Ficus lyrata",
+      "rank": "species",
+      "names": {
+        "zh": "琴叶榕",
+        "ja": "フィカス・リラータ（カシワバゴムノキ）",
+        "en": "Fiddle-leaf fig"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "cn_smzdm_2026"
+      ],
+      "light": {
+        "tiers": [
+          "sunny",
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 16.0,
+        "fertilize_days": 14,
+        "growth_form": "upright",
+        "hc365_match": "Ficus lyrata",
+        "turn_pot_reminder": true
+      },
+      "status": "ready"
+    },
+    {
+      "id": "ficus-microcarpa",
+      "scientific_name": "Ficus microcarpa",
+      "rank": "species",
+      "names": {
+        "zh": "榕树（人参榕）",
+        "ja": "ガジュマル",
+        "en": "Chinese banyan"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP"
+      ],
+      "market_evidence": [
+        "jp_mybest_2026"
+      ],
+      "light": {
+        "tiers": [
+          "sunny",
+          "high"
+        ],
+        "tier_source": "ncsu_toolbox",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 8.6,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "ncsu_toolbox_text_interpreted",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "fittonia",
+      "scientific_name": "Fittonia albivenis",
+      "rank": "species",
+      "names": {
+        "zh": "网纹草",
+        "ja": "フィットニア",
+        "en": "Nerve plant"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "keep_moist",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 5,
+        "water_interval_method": "assumption_v1",
+        "humidity": "high",
+        "temperature_class": "average",
+        "temp_min_c": 16.0,
+        "fertilize_days": 14,
+        "growth_form": "compact",
+        "hc365_match": "Fittonia albivenis",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "haworthia",
+      "scientific_name": "Haworthiopsis fasciata",
+      "rank": "species",
+      "names": {
+        "zh": "条纹十二卷",
+        "ja": "ハオルチア（十二の巻）",
+        "en": "Zebra haworthia"
+      },
+      "names_review": "pending_native_review",
+      "category": "succulent",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny",
+          "high"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 8.6,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "mostly_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 14,
+        "water_interval_method": "assumption_v1",
+        "humidity": "low",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "hedera-helix",
+      "scientific_name": "Hedera helix",
+      "rank": "species",
+      "names": {
+        "zh": "常春藤",
+        "ja": "ヘデラ（アイビー）",
+        "en": "English ivy"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "cn_pconline_2026"
+      ],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "cool",
+        "temp_min_c": 4.0,
+        "fertilize_days": 14,
+        "growth_form": "climbing",
+        "hc365_match": "Hedera helix",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "howea-forsteriana",
+      "scientific_name": "Howea forsteriana",
+      "rank": "species",
+      "names": {
+        "zh": "荷威椰子",
+        "ja": "ケンチャヤシ",
+        "en": "Kentia palm"
+      },
+      "names_review": "pending_native_review",
+      "category": "palm",
+      "markets": [
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium",
+          "low"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 1.7,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "hoya-carnosa",
+      "scientific_name": "Hoya carnosa",
+      "rank": "species",
+      "names": {
+        "zh": "球兰",
+        "ja": "ホヤ・カルノーサ",
+        "en": "Wax plant"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 10.0,
+        "fertilize_days": 14,
+        "growth_form": "trailing",
+        "hc365_match": "Hoya carnosa",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "hoya-kerrii",
+      "scientific_name": "Hoya kerrii",
+      "rank": "species",
+      "names": {
+        "zh": "心叶球兰",
+        "ja": "ホヤ・ケリー",
+        "en": "Sweetheart hoya"
+      },
+      "names_review": "pending_native_review",
+      "category": "succulent",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 16.0,
+        "fertilize_days": 14,
+        "growth_form": "climbing",
+        "hc365_match": "Hoya kerrii",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "kalanchoe-blossfeldiana",
+      "scientific_name": "Kalanchoe blossfeldiana",
+      "rank": "species",
+      "names": {
+        "zh": "长寿花",
+        "ja": "カランコエ",
+        "en": "Flaming Katy"
+      },
+      "names_review": "pending_native_review",
+      "category": "flowering",
+      "markets": [
+        "CN",
+        "JP",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny",
+          "high"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 8.6,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "maranta-leuconeura",
+      "scientific_name": "Maranta leuconeura",
+      "rank": "species",
+      "names": {
+        "zh": "豹纹竹芋",
+        "ja": "マランタ",
+        "en": "Prayer plant"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 14.0,
+        "fertilize_days": 14,
+        "growth_form": "trailing",
+        "hc365_match": "Maranta leuconeura v. kerchoveana",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "monstera-deliciosa",
+      "scientific_name": "Monstera deliciosa",
+      "rank": "species",
+      "names": {
+        "zh": "龟背竹",
+        "ja": "モンステラ",
+        "en": "Monstera"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "cn_pconline_2026",
+        "cn_smzdm_2026",
+        "eu_livingetc_2025"
+      ],
+      "light": {
+        "tiers": [
+          "high",
+          "medium",
+          "low"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.2,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 1.7,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 18.0,
+        "fertilize_days": 14,
+        "growth_form": "climbing",
+        "hc365_match": "Monstera deliciosa",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "nephrolepis-exaltata",
+      "scientific_name": "Nephrolepis exaltata",
+      "rank": "species",
+      "names": {
+        "zh": "波士顿蕨",
+        "ja": "ネフロレピス",
+        "en": "Boston fern"
+      },
+      "names_review": "pending_native_review",
+      "category": "fern",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "high",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "peperomia-obtusifolia",
+      "scientific_name": "Peperomia obtusifolia",
+      "rank": "species",
+      "names": {
+        "zh": "豆瓣绿",
+        "ja": "ペペロミア・オブツシフォリア",
+        "en": "Baby rubber plant"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 12.0,
+        "fertilize_days": 30,
+        "growth_form": "compact",
+        "hc365_match": "Peperomia obtusifolia 'Variegata'",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "peperomia-caperata",
+      "scientific_name": "Peperomia caperata",
+      "rank": "species",
+      "names": {
+        "zh": "皱叶椒草",
+        "ja": "ペペロミア・カペラータ",
+        "en": "Emerald ripple peperomia"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 12.0,
+        "fertilize_days": 14,
+        "growth_form": "compact",
+        "hc365_match": "Peperomia caperata",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "philodendron-hederaceum",
+      "scientific_name": "Philodendron hederaceum",
+      "rank": "species",
+      "names": {
+        "zh": "心叶蔓绿绒",
+        "ja": "フィロデンドロン・オキシカルジウム",
+        "en": "Heartleaf philodendron"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium",
+          "low"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 1.7,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 14.0,
+        "fertilize_days": 14,
+        "growth_form": "trailing",
+        "hc365_match": "Philodendron hederaceum",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "thaumatophyllum-bipinnatifidum",
+      "scientific_name": "Thaumatophyllum bipinnatifidum",
+      "rank": "species",
+      "names": {
+        "zh": "春羽",
+        "ja": "セローム",
+        "en": "Lacy tree philodendron"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium",
+          "low"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.2,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 1.7,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "pilea-cadierei",
+      "scientific_name": "Pilea cadierei",
+      "rank": "species",
+      "names": {
+        "zh": "冷水花",
+        "ja": "ピレア・カディエレイ",
+        "en": "Aluminum plant"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "keep_moist",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 5,
+        "water_interval_method": "assumption_v1",
+        "humidity": "high",
+        "temperature_class": "average",
+        "temp_min_c": 12.0,
+        "fertilize_days": 14,
+        "growth_form": "compact",
+        "hc365_match": "Pilea cadierei 'Variegata'",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "polyscias-fruticosa",
+      "scientific_name": "Polyscias fruticosa",
+      "rank": "species",
+      "names": {
+        "zh": "南洋参",
+        "ja": "ポリシャス",
+        "en": "Ming aralia"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "JP",
+        "US"
+      ],
+      "market_evidence": [
+        "jp_rankking_2025"
+      ],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "radermachera-sinica",
+      "scientific_name": "Radermachera sinica",
+      "rank": "species",
+      "names": {
+        "zh": "幸福树（菜豆树）",
+        "ja": "ステレオスペルマム",
+        "en": "China doll"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high"
+        ],
+        "tier_source": "uf_rh917",
+        "dli_min": 1.9,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": null,
+        "water_source": null,
+        "water_interval_days_base": null,
+        "water_interval_method": null,
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "partial"
+    },
+    {
+      "id": "rhapis-excelsa",
+      "scientific_name": "Rhapis excelsa",
+      "rank": "species",
+      "names": {
+        "zh": "棕竹",
+        "ja": "カンノンチク",
+        "en": "Lady palm"
+      },
+      "names_review": "pending_native_review",
+      "category": "palm",
+      "markets": [
+        "CN",
+        "JP"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "saintpaulia",
+      "scientific_name": "Streptocarpus sect. Saintpaulia",
+      "rank": "genus",
+      "names": {
+        "zh": "非洲紫罗兰",
+        "ja": "セントポーリア",
+        "en": "African violet"
+      },
+      "names_review": "pending_native_review",
+      "category": "flowering",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "keep_moist",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 5,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 16.0,
+        "fertilize_days": 30,
+        "growth_form": "compact",
+        "hc365_match": "Streptocarpus ionantha",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "schlumbergera-truncata",
+      "scientific_name": "Schlumbergera truncata",
+      "rank": "species",
+      "names": {
+        "zh": "蟹爪兰",
+        "ja": "シャコバサボテン",
+        "en": "Christmas cactus"
+      },
+      "names_review": "pending_native_review",
+      "category": "succulent",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 12.0,
+        "fertilize_days": 14,
+        "growth_form": "compact",
+        "hc365_match": "Schlumbergera truncata",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "scindapsus-pictus",
+      "scientific_name": "Scindapsus pictus",
+      "rank": "species",
+      "names": {
+        "zh": "银星绿萝",
+        "ja": "スキンダプサス",
+        "en": "Satin pothos"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 1.7,
+        "dli_ideal_high": 4.3,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 10.0,
+        "fertilize_days": 14,
+        "growth_form": "climbing",
+        "hc365_match": "Scindapsus pictus 'Silvery Anne'",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "spathiphyllum",
+      "scientific_name": "Spathiphyllum spp.",
+      "rank": "genus",
+      "names": {
+        "zh": "白掌（一帆风顺）",
+        "ja": "スパティフィラム",
+        "en": "Peace lily"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "cn_pconline_2026"
+      ],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "keep_moist",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 5,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 18.0,
+        "fertilize_days": 14,
+        "growth_form": "upright",
+        "hc365_match": "Spathiphyllum wallisii",
+        "turn_pot_reminder": true
+      },
+      "status": "ready"
+    },
+    {
+      "id": "syngonium-podophyllum",
+      "scientific_name": "Syngonium podophyllum",
+      "rank": "species",
+      "names": {
+        "zh": "合果芋",
+        "ja": "シンゴニウム",
+        "en": "Arrowhead plant"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium",
+          "low"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 1.7,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 16.0,
+        "fertilize_days": 14,
+        "growth_form": "climbing",
+        "hc365_match": "Syngonium podophyllum albo-variegatum 'Marble'",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "tillandsia",
+      "scientific_name": "Tillandsia spp.",
+      "rank": "genus",
+      "names": {
+        "zh": "空气凤梨",
+        "ja": "エアプランツ（チランジア）",
+        "en": "Air plant"
+      },
+      "names_review": "pending_native_review",
+      "category": "bromeliad",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "jp_mybest_2026"
+      ],
+      "light": {
+        "tiers": [
+          "high"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 16.0,
+        "fertilize_days": 30,
+        "growth_form": "compact",
+        "hc365_match": "Tillandsia ionantha",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "yucca-gigantea",
+      "scientific_name": "Yucca gigantea",
+      "rank": "species",
+      "names": {
+        "zh": "象脚丝兰（荷兰铁）",
+        "ja": "ユッカ",
+        "en": "Spineless yucca"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "EU"
+      ],
+      "market_evidence": [
+        "jp_mybest_2026"
+      ],
+      "light": {
+        "tiers": [
+          "high"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "low",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "agave",
+      "scientific_name": "Agave spp.",
+      "rank": "genus",
+      "names": {
+        "zh": "龙舌兰",
+        "ja": "アガベ",
+        "en": "Agave"
+      },
+      "names_review": "pending_native_review",
+      "category": "succulent",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 8.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 8.6,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "echeveria",
+      "scientific_name": "Echeveria spp.",
+      "rank": "genus",
+      "names": {
+        "zh": "拟石莲花",
+        "ja": "エケベリア",
+        "en": "Echeveria"
+      },
+      "names_review": "pending_native_review",
+      "category": "succulent",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny",
+          "high"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 8.6,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "mostly_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 14,
+        "water_interval_method": "assumption_v1",
+        "humidity": "low",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "platycerium-bifurcatum",
+      "scientific_name": "Platycerium bifurcatum",
+      "rank": "species",
+      "names": {
+        "zh": "鹿角蕨",
+        "ja": "ビカクシダ",
+        "en": "Staghorn fern"
+      },
+      "names_review": "pending_native_review",
+      "category": "fern",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 12.0,
+        "fertilize_days": 90,
+        "growth_form": "bushy",
+        "hc365_match": "Platycerium bifurcatum",
+        "turn_pot_reminder": true
+      },
+      "status": "ready"
+    },
+    {
+      "id": "ardisia-crenata",
+      "scientific_name": "Ardisia crenata",
+      "rank": "species",
+      "names": {
+        "zh": "朱砂根（富贵籽）",
+        "ja": "マンリョウ",
+        "en": "Coral berry"
+      },
+      "names_review": "pending_native_review",
+      "category": "flowering",
+      "markets": [
+        "CN",
+        "JP"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "keep_moist",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 5,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 12.0,
+        "fertilize_days": 30,
+        "growth_form": "upright",
+        "hc365_match": "Ardisia crenata",
+        "turn_pot_reminder": true
+      },
+      "status": "ready"
+    },
+    {
+      "id": "citrus-microcarpa",
+      "scientific_name": "Citrus × microcarpa",
+      "rank": "species",
+      "names": {
+        "zh": "四季橘",
+        "ja": "シキキツ（カラマンシー）",
+        "en": "Calamondin"
+      },
+      "names_review": "pending_native_review",
+      "category": "flowering",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny",
+          "high"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 8.6,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "cool",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "hibiscus-rosa-sinensis",
+      "scientific_name": "Hibiscus rosa-sinensis",
+      "rank": "species",
+      "names": {
+        "zh": "朱槿（扶桑）",
+        "ja": "ハイビスカス",
+        "en": "Chinese hibiscus"
+      },
+      "names_review": "pending_native_review",
+      "category": "flowering",
+      "markets": [
+        "CN",
+        "JP"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 8.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 8.6,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "pelargonium-hortorum",
+      "scientific_name": "Pelargonium × hortorum",
+      "rank": "species",
+      "names": {
+        "zh": "天竺葵",
+        "ja": "ゼラニウム",
+        "en": "Geranium"
+      },
+      "names_review": "pending_native_review",
+      "category": "flowering",
+      "markets": [
+        "CN",
+        "JP",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny",
+          "high"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 8.6,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "cool",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "euphorbia-pulcherrima",
+      "scientific_name": "Euphorbia pulcherrima",
+      "rank": "species",
+      "names": {
+        "zh": "一品红",
+        "ja": "ポインセチア",
+        "en": "Poinsettia"
+      },
+      "names_review": "pending_native_review",
+      "category": "flowering",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny",
+          "high"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 8.6,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "araucaria-heterophylla",
+      "scientific_name": "Araucaria heterophylla",
+      "rank": "species",
+      "names": {
+        "zh": "南洋杉",
+        "ja": "シマナンヨウスギ（アラウカリア）",
+        "en": "Norfolk Island pine"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 1.3,
+        "dli_min_source": "uf_rh917",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "keep_moist",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 5,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "ceropegia-woodii",
+      "scientific_name": "Ceropegia woodii",
+      "rank": "species",
+      "names": {
+        "zh": "爱之蔓",
+        "ja": "ハートカズラ",
+        "en": "String of hearts"
+      },
+      "names_review": "pending_native_review",
+      "category": "succulent",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": 10.0,
+        "fertilize_days": 30,
+        "growth_form": "trailing",
+        "hc365_match": "Ceropegia linearis subsp. woodii 'Variegata'",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "begonia-rex",
+      "scientific_name": "Begonia Rex Cultorum Group",
+      "rank": "group",
+      "names": {
+        "zh": "蟆叶秋海棠",
+        "ja": "レックスベゴニア",
+        "en": "Rex begonia"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "uga_b1318",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "uga_b1318",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": "average",
+        "temperature_class": "average",
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "phalaenopsis",
+      "scientific_name": "Phalaenopsis spp.",
+      "rank": "genus",
+      "names": {
+        "zh": "蝴蝶兰",
+        "ja": "コチョウラン",
+        "en": "Moth orchid"
+      },
+      "names_review": "pending_native_review",
+      "category": "orchid",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "medium",
+          "low"
+        ],
+        "tier_source": "ncsu_toolbox",
+        "dli_min": 0.2,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 1.7,
+        "dli_ideal_high": 4.3,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "ncsu_toolbox_text_interpreted",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": 18.0,
+        "fertilize_days": 14,
+        "growth_form": "upright",
+        "hc365_match": "Phalaenopsis sp.",
+        "turn_pot_reminder": true
+      },
+      "status": "ready"
+    },
+    {
+      "id": "zamioculcas-zamiifolia",
+      "scientific_name": "Zamioculcas zamiifolia",
+      "rank": "species",
+      "names": {
+        "zh": "金钱树（雪铁芋）",
+        "ja": "ザミオクルカス",
+        "en": "ZZ plant"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "low"
+        ],
+        "tier_source": "ncsu_toolbox",
+        "dli_min": 0.2,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "mostly_dry",
+        "water_source": "ncsu_toolbox_text_interpreted",
+        "water_interval_days_base": 14,
+        "water_interval_method": "assumption_v1",
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": 16.0,
+        "fertilize_days": 90,
+        "growth_form": "upright",
+        "hc365_match": "Zamioculcas zamiifolia",
+        "turn_pot_reminder": true
+      },
+      "status": "ready"
+    },
+    {
+      "id": "dracaena-sanderiana",
+      "scientific_name": "Dracaena sanderiana",
+      "rank": "species",
+      "names": {
+        "zh": "富贵竹",
+        "ja": "ミリオンバンブー",
+        "en": "Lucky bamboo"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "medium",
+          "low"
+        ],
+        "tier_source": "ncsu_toolbox",
+        "dli_min": 0.2,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 1.7,
+        "dli_ideal_high": 4.3,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "keep_moist",
+        "water_source": "ncsu_toolbox_text_interpreted",
+        "water_interval_days_base": 5,
+        "water_interval_method": "assumption_v1",
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "pachira-aquatica",
+      "scientific_name": "Pachira aquatica",
+      "rank": "species",
+      "names": {
+        "zh": "发财树",
+        "ja": "パキラ",
+        "en": "Money tree"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [
+        "cn_smzdm_2026",
+        "jp_mybest_2026"
+      ],
+      "light": {
+        "tiers": [
+          "high"
+        ],
+        "tier_source": "ncsu_toolbox",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "ncsu_toolbox_text_interpreted",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": 12.0,
+        "fertilize_days": 14,
+        "growth_form": "upright",
+        "hc365_match": "Pachira aquatica 'Variegata'",
+        "turn_pot_reminder": true
+      },
+      "status": "ready"
+    },
+    {
+      "id": "pilea-peperomioides",
+      "scientific_name": "Pilea peperomioides",
+      "rank": "species",
+      "names": {
+        "zh": "镜面草",
+        "ja": "ピレア・ペペロミオイデス",
+        "en": "Chinese money plant"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "ncsu_toolbox",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "ncsu_toolbox_text_interpreted",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": 12.0,
+        "fertilize_days": 14,
+        "growth_form": "upright",
+        "hc365_match": "Pilea peperomioides",
+        "turn_pot_reminder": true
+      },
+      "status": "ready"
+    },
+    {
+      "id": "olea-europaea",
+      "scientific_name": "Olea europaea",
+      "rank": "species",
+      "names": {
+        "zh": "油橄榄",
+        "ja": "オリーブ",
+        "en": "Olive tree"
+      },
+      "names_review": "pending_native_review",
+      "category": "tree",
+      "markets": [
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny"
+        ],
+        "tier_source": "ncsu_toolbox",
+        "dli_min": 8.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 8.6,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": null,
+        "water_source": null,
+        "water_interval_days_base": null,
+        "water_interval_method": null,
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "partial"
+    },
+    {
+      "id": "strelitzia-reginae",
+      "scientific_name": "Strelitzia reginae",
+      "rank": "species",
+      "names": {
+        "zh": "鹤望兰（天堂鸟）",
+        "ja": "ストレリチア・レギネ",
+        "en": "Bird of paradise"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "cn_smzdm_2026",
+        "jp_mybest_2026"
+      ],
+      "light": {
+        "tiers": [
+          "sunny",
+          "high"
+        ],
+        "tier_source": "ncsu_toolbox",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 8.6,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "ncsu_toolbox_text_interpreted",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "strelitzia-nicolai",
+      "scientific_name": "Strelitzia nicolai",
+      "rank": "species",
+      "names": {
+        "zh": "大鹤望兰",
+        "ja": "ストレリチア・オーガスタ",
+        "en": "Giant bird of paradise"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [
+        "jp_mybest_2026",
+        "jp_rankking_2025"
+      ],
+      "light": {
+        "tiers": [
+          "high"
+        ],
+        "tier_source": "ncsu_toolbox",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "ncsu_toolbox_text_interpreted",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "asparagus-setaceus",
+      "scientific_name": "Asparagus setaceus",
+      "rank": "species",
+      "names": {
+        "zh": "文竹",
+        "ja": "アスパラガス・プルモーサス",
+        "en": "Asparagus fern"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "ncsu_toolbox",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "ncsu_toolbox_text_interpreted",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "alocasia",
+      "scientific_name": "Alocasia spp.",
+      "rank": "genus",
+      "names": {
+        "zh": "海芋（滴水观音）",
+        "ja": "クワズイモ（アロカシア）",
+        "en": "Alocasia / elephant ear"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high",
+          "medium"
+        ],
+        "tier_source": "ncsu_toolbox",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "keep_moist",
+        "water_source": "ncsu_toolbox_text_interpreted",
+        "water_interval_days_base": 5,
+        "water_interval_method": "assumption_v1",
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "gardenia-jasminoides",
+      "scientific_name": "Gardenia jasminoides",
+      "rank": "species",
+      "names": {
+        "zh": "栀子花",
+        "ja": "クチナシ",
+        "en": "Gardenia"
+      },
+      "names_review": "pending_native_review",
+      "category": "flowering",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny",
+          "high",
+          "medium"
+        ],
+        "tier_source": "ncsu_toolbox",
+        "dli_min": 0.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "keep_moist",
+        "water_source": "ncsu_toolbox_text_interpreted",
+        "water_interval_days_base": 5,
+        "water_interval_method": "assumption_v1",
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "jasminum-sambac",
+      "scientific_name": "Jasminum sambac",
+      "rank": "species",
+      "names": {
+        "zh": "茉莉花",
+        "ja": "マツリカ（ジャスミン）",
+        "en": "Arabian jasmine"
+      },
+      "names_review": "pending_native_review",
+      "category": "flowering",
+      "markets": [
+        "CN",
+        "JP"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny"
+        ],
+        "tier_source": "ncsu_toolbox",
+        "dli_min": 8.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 8.6,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "keep_moist",
+        "water_source": "ncsu_toolbox_text_interpreted",
+        "water_interval_days_base": 5,
+        "water_interval_method": "assumption_v1",
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "kroenleinia-grusonii",
+      "scientific_name": "Kroenleinia grusonii",
+      "rank": "species",
+      "names": {
+        "zh": "金琥",
+        "ja": "キンシャチ（金鯱）",
+        "en": "Golden barrel cactus"
+      },
+      "names_review": "pending_native_review",
+      "category": "succulent",
+      "markets": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny",
+          "high"
+        ],
+        "tier_source": "ncsu_toolbox",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 8.6,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": "mostly_dry",
+        "water_source": "ncsu_toolbox_text_interpreted",
+        "water_interval_days_base": 14,
+        "water_interval_method": "assumption_v1",
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "ready"
+    },
+    {
+      "id": "curio-rowleyanus",
+      "scientific_name": "Curio rowleyanus",
+      "rank": "species",
+      "names": {
+        "zh": "珍珠吊兰（佛珠）",
+        "ja": "グリーンネックレス",
+        "en": "String of pearls"
+      },
+      "names_review": "pending_native_review",
+      "category": "succulent",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "high"
+        ],
+        "tier_source": "ncsu_toolbox",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 4.3,
+        "dli_ideal_high": 8.6,
+        "dli_ideal_source": "tier_rule_v1",
+        "direct_sun_ok": false
+      },
+      "care": {
+        "water_code": "surface_dry",
+        "water_source": "ncsu_toolbox_text_interpreted",
+        "water_interval_days_base": 7,
+        "water_interval_method": "assumption_v1",
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": 10.0,
+        "fertilize_days": 90,
+        "growth_form": "trailing",
+        "hc365_match": "Curio rowleyanus",
+        "turn_pot_reminder": false
+      },
+      "status": "ready"
+    },
+    {
+      "id": "ocimum-basilicum",
+      "scientific_name": "Ocimum basilicum",
+      "rank": "species",
+      "names": {
+        "zh": "罗勒",
+        "ja": "バジル",
+        "en": "Basil"
+      },
+      "names_review": "pending_native_review",
+      "category": "herb",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny",
+          "high"
+        ],
+        "tier_source": "ncsu_toolbox",
+        "dli_min": 1.3,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 12.0,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "msu_dli_2019",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": null,
+        "water_source": null,
+        "water_interval_days_base": null,
+        "water_interval_method": null,
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "partial"
+    },
+    {
+      "id": "mentha",
+      "scientific_name": "Mentha spp.",
+      "rank": "genus",
+      "names": {
+        "zh": "薄荷",
+        "ja": "ミント",
+        "en": "Mint"
+      },
+      "names_review": "pending_native_review",
+      "category": "herb",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny"
+        ],
+        "tier_source": "msu_dli_2019",
+        "dli_min": 8.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 12.0,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "msu_dli_2019",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": null,
+        "water_source": null,
+        "water_interval_days_base": null,
+        "water_interval_method": null,
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "partial"
+    },
+    {
+      "id": "salvia-rosmarinus",
+      "scientific_name": "Salvia rosmarinus",
+      "rank": "species",
+      "names": {
+        "zh": "迷迭香",
+        "ja": "ローズマリー",
+        "en": "Rosemary"
+      },
+      "names_review": "pending_native_review",
+      "category": "herb",
+      "markets": [
+        "CN",
+        "JP",
+        "US",
+        "EU"
+      ],
+      "market_evidence": [],
+      "light": {
+        "tiers": [
+          "sunny"
+        ],
+        "tier_source": "msu_dli_2019",
+        "dli_min": 8.6,
+        "dli_min_source": "tier_rule_v1",
+        "dli_ideal_low": 12.0,
+        "dli_ideal_high": null,
+        "dli_ideal_source": "msu_dli_2019",
+        "direct_sun_ok": true
+      },
+      "care": {
+        "water_code": null,
+        "water_source": null,
+        "water_interval_days_base": null,
+        "water_interval_method": null,
+        "humidity": null,
+        "temperature_class": null,
+        "temp_min_c": null,
+        "fertilize_days": null,
+        "growth_form": null,
+        "hc365_match": null,
+        "turn_pot_reminder": null
+      },
+      "status": "partial"
+    },
+    {
+      "id": "ficus-umbellata",
+      "scientific_name": "Ficus umbellata",
+      "rank": "species",
+      "names": {
+        "zh": "伞叶榕",
+        "ja": "フィカス・ウンベラータ",
+        "en": "Umbrella fig"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "JP"
+      ],
+      "market_evidence": [],
+      "light": null,
+      "care": null,
+      "status": "needs_source"
+    },
+    {
+      "id": "ficus-benghalensis",
+      "scientific_name": "Ficus benghalensis",
+      "rank": "species",
+      "names": {
+        "zh": "孟加拉榕",
+        "ja": "フィカス・ベンガレンシス",
+        "en": "Banyan fig"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "JP"
+      ],
+      "market_evidence": [],
+      "light": null,
+      "care": null,
+      "status": "needs_source"
+    },
+    {
+      "id": "cojoba-arborea",
+      "scientific_name": "Cojoba arborea",
+      "rank": "species",
+      "names": {
+        "zh": "美洲合欢（含羞树）",
+        "ja": "エバーフレッシュ",
+        "en": "Ever fresh tree"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "JP"
+      ],
+      "market_evidence": [],
+      "light": null,
+      "care": null,
+      "status": "needs_source"
+    },
+    {
+      "id": "cinnamomum-kotoense",
+      "scientific_name": "Cinnamomum kotoense",
+      "rank": "species",
+      "names": {
+        "zh": "平安树（兰屿肉桂）",
+        "ja": "ランダイニッケイ",
+        "en": "Lanyu cinnamon"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN"
+      ],
+      "market_evidence": [],
+      "light": null,
+      "care": null,
+      "status": "needs_source"
+    },
+    {
+      "id": "hydrocotyle-verticillata",
+      "scientific_name": "Hydrocotyle verticillata",
+      "rank": "species",
+      "names": {
+        "zh": "铜钱草",
+        "ja": "ウォーターコイン",
+        "en": "Whorled pennywort"
+      },
+      "names_review": "pending_native_review",
+      "category": "foliage",
+      "markets": [
+        "CN",
+        "JP"
+      ],
+      "market_evidence": [],
+      "light": null,
+      "care": null,
+      "status": "needs_source"
+    }
+  ]
+}
